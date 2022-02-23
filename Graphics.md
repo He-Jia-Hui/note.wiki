@@ -35,4 +35,5 @@
 平移操作不属于线性变换，为了把所有的变换以相同方式表示，引入了齐次坐标，增加了一个维度，其中点所增加的维度数值为1，向量为0，这是因为向量经过平移变换如图中
 乘以一个平移变换矩阵得到的还是向量本身，0保证了这点  
 ![](https://github.com/He-Jia-Hui/note/blob/f4d9ad04a7eab70e7eeb0db2ab61497968db4b2e/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-7.png)  
-![](https://github.com/He-Jia-Hui/note/blob/361550911e6b18a2c5a22dc4fb868743fd7ca7df/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-8.png)
+![](https://github.com/He-Jia-Hui/note/blob/6836917919cd108778d2a4875ddbe900ea6d8c3b/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-8.png)  
+点加点转化后为定义为中点
