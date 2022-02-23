@@ -1,3 +1,4 @@
+## 第一课  
 ### 向量点乘作用  
 ![](https://github.com/He-Jia-Hui/note/blob/068c95cda4a8e243310a9d6b7d27beb753bd74b5/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course1-1.png)  
 计算法线与向量夹角，计算向量投影，分解向量为与投影方向垂直向量和与平行的向量，计算两向量是否接近  
@@ -16,4 +17,6 @@
 ### 矩阵相乘  
 没有交换律，有分配律和结合律  
 **2d用于求关于y轴镜像**  
-![](https://github.com/He-Jia-Hui/note/blob/ffe155d289518dee93f186dfeddb8f99b56623c8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course1-5.png)
+![](https://github.com/He-Jia-Hui/note/blob/ffe155d289518dee93f186dfeddb8f99b56623c8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course1-5.png)  
+还可用于替换向量点乘和叉乘  
+![](https://github.com/He-Jia-Hui/note/blob/c20f6aef7f01b1bbda28dfb67edfd0e84b30ea0a/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course1-6.png)
