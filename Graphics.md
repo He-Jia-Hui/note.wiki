@@ -29,4 +29,10 @@
 ![](https://github.com/He-Jia-Hui/note/blob/71d52c6a029bab0674b536e47182e49ba7fb52d1/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-3.png)  
 ### 绕o点逆时针旋转  
 ![](https://github.com/He-Jia-Hui/note/blob/aeeb41864cb59735223ee550da56c9ada3e334bb/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-4.png)
-![](https://github.com/He-Jia-Hui/note/blob/aeeb41864cb59735223ee550da56c9ada3e334bb/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-5.png)
+![](https://github.com/He-Jia-Hui/note/blob/aeeb41864cb59735223ee550da56c9ada3e334bb/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-5.png)  
+### 平移  
+![](https://github.com/He-Jia-Hui/note/blob/8613129715551798aabbde9308f50337fb940101/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-6.png)  
+平移操作不属于线性变换，为了把所有的变换以相同方式表示，引入了齐次坐标，增加了一个维度，其中点所增加的维度数值为1，向量为0，这是因为向量经过平移变换如图中
+乘以一个平移变换矩阵得到的还是向量本身，0保证了这点  
+![](https://github.com/He-Jia-Hui/note/blob/f4d9ad04a7eab70e7eeb0db2ab61497968db4b2e/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-7.png)  
+![](https://github.com/He-Jia-Hui/note/blob/361550911e6b18a2c5a22dc4fb868743fd7ca7df/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-8.png)
