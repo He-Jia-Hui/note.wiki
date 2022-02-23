@@ -7,9 +7,14 @@
 根据两向量建立坐标系，两同向向量相叉乘为0向量  
 ![](https://github.com/He-Jia-Hui/note/blob/d04e2f04c86fcbf1cc03ccda342143acf8b89103/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course1-3.png)  
 可用于判断向量在令一向量的左边还是右边，如图中
-# b(2,4,0) x a(-1,4,0)=  
+#### b(2,4,0) x a(-1,4,0)=  
 ![](https://github.com/He-Jia-Hui/note/blob/5fded5c65ea1aa3e01a85abf8ffc3ae17e29f71b/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course1-4.png)
-# =(0,0,12)
+#### =(0,0,12)
 方向由屏幕向外，
 亦可以判断某点是否在三角形内，如由
-# ABxAP与BCxBP与CAxCP方向均为屏幕向外则P在▲ABC内
+#### ABxAP与BCxBP与CAxCP方向均为屏幕向外(同向)则P在▲ABC内
+在边上：其中一个叉乘为0，其他叉乘同向  
+### 矩阵相乘  
+没有交换律，有分配律和结合律
+2d用于求关于y镜像  
+![](https://github.com/He-Jia-Hui/note/blob/ffe155d289518dee93f186dfeddb8f99b56623c8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course1-5.png)
