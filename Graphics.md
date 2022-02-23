@@ -15,6 +15,6 @@
 #### ABxAP与BCxBP与CAxCP方向均为屏幕向外(同向)则P在▲ABC内
 在边上：其中一个叉乘为0，其他叉乘同向  
 ### 矩阵相乘  
-没有交换律，有分配律和结合律
-2d用于求关于y镜像  
+没有交换律，有分配律和结合律  
+#### 2d用于求关于y轴镜像  
 ![](https://github.com/He-Jia-Hui/note/blob/ffe155d289518dee93f186dfeddb8f99b56623c8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course1-5.png)
