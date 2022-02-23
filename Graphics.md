@@ -49,6 +49,11 @@
 ### 三维坐标变换  
 ![](https://github.com/He-Jia-Hui/note/blob/7de1db600492a2cfdcb0744fd41a33c5b5c32172/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-13.png)  
 不管几维，都是先做线性变换后做平移变换  
-## 第三课  
+## 第三课观测变换  
 ![](https://github.com/He-Jia-Hui/note/blob/b89c5aedc49b7b0b329ab32a162bc305aebd4560/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course3-1.png)  
-反向旋转矩阵规律
+反向旋转矩阵规律  
+三维旋转  
+![](https://github.com/He-Jia-Hui/note/blob/198093ffbcd1f7b7d6671946731b857ef47702f9/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course3-2.png)
+### 视图变换  
+
+### 投影变换  
