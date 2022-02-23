@@ -36,4 +36,16 @@
 乘以一个平移变换矩阵得到的还是向量本身，0保证了这点  
 ![](https://github.com/He-Jia-Hui/note/blob/f4d9ad04a7eab70e7eeb0db2ab61497968db4b2e/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-7.png)  
 ![](https://github.com/He-Jia-Hui/note/blob/6836917919cd108778d2a4875ddbe900ea6d8c3b/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-8.png)  
-点加点转化后为定义为中点
+点加点转化后为定义为中点  
+![](https://github.com/He-Jia-Hui/note/blob/a4c3a049dea21a80be8ab208aab2e01258036fed/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-9.png)  
+### 逆变换  
+乘以对应正变换的逆矩阵  
+### 变换组合  
+变换矩阵相乘，顺序相当重要，对于变换顺序和乘法排列如图所示  
+![](https://github.com/He-Jia-Hui/note/blob/c3752cc8e649eb6e36e5ec1e0611f866b8acf636/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-10.png)  
+![](https://github.com/He-Jia-Hui/note/blob/569d86d3114f86143e4780cb705b07cdf7af921c/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-11.png)  
+### 绕任意点旋转  
+![](https://github.com/He-Jia-Hui/note/blob/901c9c6e2c232bdd4c3b6d8a27590f1368a645e9/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-12.png)  
+### 三维坐标变换  
+![](https://github.com/He-Jia-Hui/note/blob/7de1db600492a2cfdcb0744fd41a33c5b5c32172/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6/course2-13.png)  
+不管几维，都是先做线性变换后做平移变换
